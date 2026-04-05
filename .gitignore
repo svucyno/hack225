@@ -1,0 +1,22 @@
+# Global
+node_modules/
+.DS_Store
+.env*
+.cache/
+.vscode/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+
+# Backend
+backend/__pycache__/
+backend/*.pyc
+backend/venv/
+backend/.env
+
+# Artifacts
+.gemini/
+.agents/
+/tmp/
